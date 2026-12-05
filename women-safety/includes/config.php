@@ -1,0 +1,20 @@
+<?php
+define('DB_HOST',     'localhost');
+define('DB_NAME',     'women_safety_db');
+define('DB_USER',     'root');
+define('DB_PASS',     '');
+define('DB_CHARSET',  'utf8mb4');
+define('SITE_NAME',   'SafeHer');
+define('SITE_URL',    'http://localhost/women-safety');
+define('SITE_EMAIL',  'support@womensafety.in');
+define('SMS_ENABLED',          true);
+define('TWILIO_ACCOUNT_SID',   'ACxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx');
+define('TWILIO_AUTH_TOKEN',    'your_auth_token_here');
+define('TWILIO_FROM_NUMBER',   '+1234567890');
+define('FAST2SMS_API_KEY',     'your_fast2sms_api_key_here');
+define('USE_FAST2SMS',         true);
+define('SESSION_NAME',         'wss_session');
+define('SESSION_LIFETIME',     86400);
+define('BCRYPT_COST',          12);
+define('TOKEN_SECRET',         'change_this_to_a_long_random_secret_key_in_production');
+date_default_timezone_set('Asia/Kolkata');
